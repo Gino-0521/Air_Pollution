@@ -6,7 +6,7 @@
 .header{
     min-height: 100vh;
     width: 100%;
-    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(images/background.jpeg);
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(images/background2.jpeg);
     background-position: center;
     background-size: cover;
     position: relative;
@@ -50,7 +50,7 @@ nav img{
 }
 .text-box{
     width: 90%;
-    color:rgb(202, 223, 242);
+    color:rgb(255, 255, 255);
     position: absolute;
     top: 50%;
     left: 50%;
@@ -65,20 +65,38 @@ nav img{
     color: whitesmoke;
     margin: auto;
 }
-.visit{
+.visit {
     text-decoration: none;
-    color:aliceblue;
-    border: 2px solid aliceblue;
+    color: aliceblue;
+    border: 5px solid rgb(255, 255, 255);
     padding: 12px 34px;
-    font-size: 13px;
-    position:static;
-    cursor:pointer;
-    display:inline-block;
+    font-size: 15px;
+    position: static;
+    cursor: pointer;
+    display: inline-block;
+    border-radius: 5px; /* Optional: adds rounded corners */
+    animation: pulse 2s infinite; /* Adds a pulsing effect */
 }
-.visit:hover{
-    background:  rgba(3, 53, 255, 0.984);
-    transition: 1s;
+
+/* -- Pulse Effect -- */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1); /* Scale up in the middle of the animation */
+    }
+    100% {
+        transform: scale(1);
+    }
 }
+
+.visit:hover {
+    background: rgba(3, 53, 255, 0.984);
+    animation: none; /* Stops the pulse effect on hover */
+    transform: scale(1.1); /* Slightly enlarge on hover */
+}
+
 .info{
     height: 100%;
     position: relative;
@@ -89,20 +107,40 @@ nav img{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 90vh; 
+    height: 90vh;
     position: relative;
     text-align: center;
-    display: flex;
     flex-direction: column;
-    font-size: 32px
+    font-size: 32px;
+    border: 5px solid rgb(205, 0, 0); /* Add border around the map */
+    border-radius: 15px; /* Rounded corners for the container */
+    box-shadow: 0px 4px 15px rgb(255, 255, 255); /* Subtle shadow around the container */
+    overflow: hidden; /* Ensures the map fits inside the container without overflow */
+    background-color: #000000; /* Light background color */
+    margin: 20px; /* Optional margin */
 }
-.map h1{
+
+.map h1 {
     margin-bottom: 20px;
+    font-size: 36px;
+    color: #ffffff; /* Heading color */
+    font-weight: 700; /* Bold heading */
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
-.map #map {
-    width: 90%; 
-    height: 90%; 
+
+
+#map {
+    width: 90%;
+    height: 80%; /* Reduce height for better design */
+    border-radius: 10px; /* Rounded corners for the map */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow for map */
+    border: 3px solid #ddd; /* Light border around the map */
 }
+
+
+
+
 
 /*---footer---*/
 .footer{
@@ -132,12 +170,35 @@ nav img{
 }
 
 
-/*--- info page----*/
+/* --- Info Page Wrapper --- */
+/* --- Info Page Wrapper --- */
+/* --- Info Page Wrapper --- */
+/* --- Info Page Wrapper --- */
+
+
+
+
 .wrapper {
+    position: relative;
     text-align: center;
     padding-top: 100px;
     padding-bottom: 100px;
 }
+
+.wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('images/info\ bg.webp'); /* Adjust the path if needed */
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;  /* Adjust opacity here */
+    z-index: -1;  /* Ensures the background is behind the content */
+}
+/* --- Image Grid Section --- */
 
 .image-grid {
     display: flex;
@@ -152,22 +213,24 @@ nav img{
     height: 400px;
     overflow: hidden;
     margin: 20px;
+    border: 8px solid #302c2c; /* Add the border to the container */
+    border-radius: 10px; /* Optional: rounded corners for the container */
 }
 
 .image-container img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: cover; /* Keeps the image aspect ratio, may crop image */
     transition: transform 0.6s ease, filter 0.6s ease;
 }
 
 .image-container .text {
-    position:absolute;
+    position: absolute;
     bottom: 0;
     left: 0;
     width: 100%;
     background: rgba(0, 0, 0, 0.7);
-    color: #fff;
+    color: #ffffff;
     padding: 10px;
     box-sizing: border-box;
     text-align: center;
@@ -184,6 +247,10 @@ nav img{
     transform: translateY(0); 
 }
 
+
+/*----contact us page----*/
+/*----contact us page----*/
+/*----contact us page----*/
 /*----contact us page----*/
 
 .location{
@@ -242,9 +309,11 @@ nav img{
     padding: 12px 34px;
     font-size: 13px;
     cursor: pointer;
+    
 }
 
 /*-----donate page-----*/
+
 .donate {
     display: flex;
     flex-direction: column;
@@ -264,20 +333,18 @@ nav img{
     margin: 0;
     margin-bottom: 40px;
 }
-.donate-col {
-    background-color: rgba(3, 53, 255, 0.984); 
-    color: white; 
-    text-align: center;
-    margin-top: 20px; 
-    font-size: 32px;
-    align-items: center;
-    justify-content: center;
-    margin:auto;
-    box-sizing: border-box; 
-    padding: 20px;
-    padding-left: 5%;
-    padding-right: 5%;
+
+.donate-col h1 {
+    font-size: 48px;
+    font-weight: bold;
+    background: linear-gradient(90deg, rgba(3, 53, 255, 1), rgb(249, 141, 33)); 
+    color: transparent;
+    background-clip: text; 
+    -webkit-background-clip: text; 
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4); 
+    margin-bottom: 20px;
 }
+
 
 /*--table--*/
 .donate {
@@ -291,14 +358,14 @@ nav img{
 table {
     width: 100%;
     border-collapse: collapse;
-    border-top:2px solid #8ea5db;
+    border-top:4px solid #8ea5db;
 }
 th, td {
     padding: 8px;
     text-align: left;
-    border-bottom: 2px solid #8ea5db;
-    border-right: 2px solid #8ea5db;
-    border-left: 2px solid #8ea5db;
+    border-bottom: 4px solid #8ea5db;
+    border-right: 4px solid #8ea5db;
+    border-left: 4px solid #8ea5db;
 }
 
 th {
@@ -320,17 +387,41 @@ a {
 
 /*-----------Tracker Section------------*/
 .tracker-page {
-    padding: 40px 20px;
-    background-color: #f5f9ff;
-    min-height: 60vh;
+    position: relative;
+    text-align: center;
+    padding: 20px; /* Add padding for content spacing */
+    color: white; /* Ensures content text is white for visibility */
+    height: 100%; /* Ensure the background covers the entire page */
+    overflow: hidden; /* Prevents overflow */
+}
+
+.tracker-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("images/tracker.webp"); /* Image path */
+    background-size: cover; /* Ensures the background image covers the entire section */
+    background-position: center; /* Centers the background image */
+    background-attachment: fixed; /* Keeps the background fixed while scrolling */
+    opacity: 0.5; /* Adjust opacity here */
+    z-index: -1; /* Places the background behind the content */
 }
 
 .search-container {
     margin: 0 auto 40px;
-    color: rgba(3, 53, 255, 0.984);
+    color: rgba(0, 0, 0, 0.984);
     max-width: 600px;
     width: 80%;
     text-align: center;
+    
+}
+
+.search-container label {
+    font-size: 20px; /* Adjust the font size as needed */
+    font-weight: bold; /* Optional: makes the label bold */
 }
 
 .search-container input {
@@ -345,7 +436,7 @@ a {
 .search-container input:focus {
     outline: none;
     border-color: rgba(3, 53, 255, 0.984);
-    box-shadow: 0 0 10px rgba(3, 53, 255, 0.2);
+    box-shadow: 0 0 10px rgb(3, 53, 255);
 }
 
 #city-aqi-container {
@@ -449,3 +540,4 @@ a {
         width: 90%;
     }
 }
+
