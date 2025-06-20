@@ -18,7 +18,7 @@ function createWidget(country, city, aqiData) {
     container.classList.add('aqi-widget');
 
     container.innerHTML = `
-        <div class="aqi-box" style="background-color: ${aqiData.style.backgroundColor}; color: ${aqiData.style.color};">
+        <div class="aqi-box" style="background-color: ${aqiData.style.backgroundColor}; color: ${aqiData.style.color};" data-status="${aqiData.impact}">
             <div class="aqi-value">${aqiData.aqi}</div>
             <div class="aqi-status">${aqiData.impact}</div>
         </div>
@@ -33,7 +33,6 @@ function createWidget(country, city, aqiData) {
 
     document.getElementById('city-aqi-container').appendChild(container);
 }
-
 
 function fetchAQIData(country, city) {
     const url = `https://api.waqi.info/feed/${city}/?token=${apiKey}`;
