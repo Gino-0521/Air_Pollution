@@ -6,7 +6,7 @@
 .header{
     min-height: 100vh;
     width: 100%;
-    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(images/haze.jpg);
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(images/background.jpeg);
     background-position: center;
     background-size: cover;
     position: relative;
@@ -114,20 +114,7 @@ nav img{
     font-weight:700;
     margin-bottom: 10px;
 }
-.icons .fa-brands {
-    color: rgba(3, 53, 255, 0.984);
-    margin: 0 13px;
-    cursor: pointer;
-    padding: 18px 0;
-}
-.icons .fa-regular {
-    color: rgba(3, 53, 255, 0.984);
-}
-.icons .fa-solid{
-    color: rgba(3, 53, 255, 0.984);
-    margin: 0 13px;
-    cursor: pointer;
-}
+
 .sub-header {
     height: 50vh;
     width: 100%;
