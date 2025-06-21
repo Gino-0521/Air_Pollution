@@ -93,8 +93,8 @@ nav img{
 
 .visit:hover {
     background: rgba(3, 53, 255, 0.984);
-    animation: none; /* Stops the pulse effect on hover */
-    transform: scale(1.1); /* Slightly enlarge on hover */
+    animation: none; 
+    transform: scale(1.1); 
 }
 
 .info{
@@ -112,11 +112,11 @@ nav img{
     text-align: center;
     flex-direction: column;
     font-size: 32px;
-    border: 5px solid rgb(205, 0, 0); /* Add border around the map */
-    border-radius: 15px; /* Rounded corners for the container */
-    box-shadow: 0px 4px 15px rgb(255, 255, 255); /* Subtle shadow around the container */
-    overflow: hidden; /* Ensures the map fits inside the container without overflow */
-    background-color: #000000; /* Light background color */
+    border: 5px solid rgb(205, 0, 0); 
+    border-radius: 15px; 
+    box-shadow: 0px 4px 15px rgb(255, 255, 255); 
+    overflow: hidden; 
+    background-color: #000000; 
     margin: 20px; /* Optional margin */
 }
 
@@ -132,10 +132,10 @@ nav img{
 
 #map {
     width: 90%;
-    height: 80%; /* Reduce height for better design */
+    height: 80%; 
     border-radius: 10px; /* Rounded corners for the map */
-    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow for map */
-    border: 3px solid #ddd; /* Light border around the map */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); 
+    border: 3px solid #ddd; 
 }
 
 
@@ -195,8 +195,8 @@ nav img{
     background-image: url('images/info\ bg\ pg.webp'); /* Adjust the path if needed */
     background-size: cover;
     background-position: center;
-    opacity: 0.5;  /* Adjust opacity here */
-    z-index: -1;  /* Ensures the background is behind the content */
+    opacity: 0.5;  
+    z-index: -1; 
 }
 /* --- Image Grid Section --- */
 
@@ -253,14 +253,23 @@ nav img{
 /*----contact us page----*/
 /*----contact us page----*/
 
-.location{
-    width: 80%;
-    margin: auto;
-    padding:80px 0;
+.location {
+    width: 90%; 
+    margin: 30px auto; 
+    padding: 60px 0; 
+    text-align: center; /* Centers the content */
+    background-color: #000000e0; 
+    border-radius: 8px; 
 }
-.location iframe{
-    width: 100%;
+
+.location iframe {
+    width: 100%; 
+    height: 450px; 
+    border: none; 
+    border-radius: 8px; 
 }
+
+
 .contact-us{
     width: 80%;
     margin: auto;
@@ -288,25 +297,25 @@ nav img{
 
 
 .contact-col div h5 {
-    font-size: 20px; /* Slightly larger font size for emphasis */
-    margin-bottom: 0px; /* Adds more space below the text */
-    color: #333333; /* Dark gray text color */
-    font-weight: 600; /* Bold text to create emphasis */
-    text-transform: capitalize; /* Capitalize each word for a polished look */
-    letter-spacing: 1px; /* Slight spacing between letters for clarity */
-    padding: 8px 0; /* Padding for better vertical alignment */
-    font-family: 'Poppins', sans-serif; /* Modern, readable font */
-    background: linear-gradient(135deg, #00bcd4, #9e05e4); /* Gradient background */
-    -webkit-background-clip: text; /* Clip the gradient to text */
-    color: transparent; /* Make the text color transparent to show gradient */
-    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
-    transition: all 0.3s ease-in-out; /* Smooth transition effect on hover */
+    font-size: 20px; 
+    margin-bottom: 0px; 
+    color: #333333; 
+    font-weight: 600; 
+    text-transform: capitalize; 
+    letter-spacing: 1px; 
+    padding: 8px 0; 
+    font-family: 'Poppins', sans-serif; 
+    background: linear-gradient(135deg, #00bcd4, #9e05e4); 
+    -webkit-background-clip: text; 
+    color: transparent; 
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3); 
+    transition: all 0.3s ease-in-out; 
 }
 
 .contact-col div h5:hover {
-    color: #1e90ff; /* Change text color to blue on hover */
-    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.4); /* Increase shadow intensity on hover */
-    transform: scale(1.05); /* Slightly enlarge the text on hover */
+    color: #1e90ff; 
+    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.4); 
+    transform: scale(1.05); 
     cursor: pointer; /* Change cursor to pointer to indicate it's clickable */
 }
 
@@ -320,27 +329,26 @@ nav img{
 
 
 .hero {
-    border: 2px solid rgba(3, 53, 255, 0.984); /* Increased border width for better visibility */
+    border: 2px solid rgba(3, 53, 255, 0.984); 
     background: transparent; /* Transparent background */
-    color: rgba(3, 53, 255, 0.984); /* Text color matching the border */
+    color: rgba(3, 53, 255, 0.984); 
     padding: 12px 34px; /* Padding around the text */
-    font-size: 16px; /* Increased font size for better readability */
+    font-size: 16px; 
     cursor: pointer; /* Indicates it's clickable */
-    border-radius: 25px; /* Rounded corners for a modern look */
-    font-weight: bold; /* Make the text bold for emphasis */
-    text-transform: uppercase; /* Capitalize all letters for a more striking appearance */
-    font-family: 'Poppins', sans-serif; /* Modern font for better readability */
-    transition: all 0.3s ease-in-out; /* Smooth transition effect */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    border-radius: 25px;
+    font-weight: bold; 
+    text-transform: uppercase; 
+    font-family: 'Poppins', sans-serif; 
+    transition: all 0.3s ease-in-out; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
 }
 
 .hero:hover {
-    background: rgba(3, 53, 255, 0.984); /* Add background color on hover */
-    color: #fff; /* Change text color to white when hovered */
-    transform: scale(1.05); /* Slightly enlarge the button for emphasis */
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Increase shadow on hover for a floating effect */
+    background: rgba(3, 53, 255, 0.984); 
+    color: #fff; 
+    transform: scale(1.05); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
 }
-
 
 
 
@@ -421,10 +429,10 @@ a {
 .tracker-page {
     position: relative;
     text-align: center;
-    padding: 20px; /* Add padding for content spacing */
-    color: white; /* Ensures content text is white for visibility */
-    height: 100%; /* Ensure the background covers the entire page */
-    overflow: hidden; /* Prevents overflow */
+    padding: 20px; 
+    color: white; 
+    height: 100%; 
+    overflow: hidden; 
 }
 
 .tracker-page::before {
@@ -434,12 +442,12 @@ a {
     left: 0;
     right: 0;
     bottom: 0;
-    background-image: url("images/tracker.webp"); /* Image path */
-    background-size: cover; /* Ensures the background image covers the entire section */
-    background-position: center; /* Centers the background image */
-    background-attachment: fixed; /* Keeps the background fixed while scrolling */
-    opacity: 0.5; /* Adjust opacity here */
-    z-index: -1; /* Places the background behind the content */
+    background-image: url("images/tracker.webp"); 
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+    opacity: 0.5; 
+    z-index: -1; 
 }
 
 .search-container {
@@ -452,8 +460,8 @@ a {
 }
 
 .search-container label {
-    font-size: 20px; /* Adjust the font size as needed */
-    font-weight: bold; /* Optional: makes the label bold */
+    font-size: 20px; 
+    font-weight: bold; 
 }
 
 .search-container input {
