@@ -281,36 +281,66 @@ nav img{
 }
 .contact-col div .fa-solid{
     font-size: 28px;
-    color: rgba(3, 53, 255, 0.984);
+    color: rgb(3, 165, 0);
     margin: 10px;
 }
 
-.contact-col div p{
-    padding: 0;
+
+
+.contact-col div h5 {
+    font-size: 20px; /* Slightly larger font size for emphasis */
+    margin-bottom: 0px; /* Adds more space below the text */
+    color: #333333; /* Dark gray text color */
+    font-weight: 600; /* Bold text to create emphasis */
+    text-transform: capitalize; /* Capitalize each word for a polished look */
+    letter-spacing: 1px; /* Slight spacing between letters for clarity */
+    padding: 8px 0; /* Padding for better vertical alignment */
+    font-family: 'Poppins', sans-serif; /* Modern, readable font */
+    background: linear-gradient(135deg, #00bcd4, #9e05e4); /* Gradient background */
+    -webkit-background-clip: text; /* Clip the gradient to text */
+    color: transparent; /* Make the text color transparent to show gradient */
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+    transition: all 0.3s ease-in-out; /* Smooth transition effect on hover */
 }
 
-.contact-col div h5{
-    font-size: 20px;
-    margin-bottom: 5px;
-    color: rgb(119, 119, 119);
-    font-weight: 400;
+.contact-col div h5:hover {
+    color: #1e90ff; /* Change text color to blue on hover */
+    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.4); /* Increase shadow intensity on hover */
+    transform: scale(1.05); /* Slightly enlarge the text on hover */
+    cursor: pointer; /* Change cursor to pointer to indicate it's clickable */
 }
-.contact-col input, .contact-col textarea{
-    width: 100%;
-    padding: 15px;
-    margin-bottom: 17px;
-    outline: none;
-    border: 1px solid black;
+
+.contact-col p {
+    font-size: 20px; 
+    margin-bottom: 20px; 
+    font-weight: bold; 
+    color: #333333; 
+    font-family: 'Poppins', sans-serif; 
 }
-.hero{
-    border: 1px solid rgba(3, 53, 255, 0.984);
-    background: transparent;
-    color:rgba(3, 53, 255, 0.984);
-    padding: 12px 34px;
-    font-size: 13px;
-    cursor: pointer;
-    
+
+
+.hero {
+    border: 2px solid rgba(3, 53, 255, 0.984); /* Increased border width for better visibility */
+    background: transparent; /* Transparent background */
+    color: rgba(3, 53, 255, 0.984); /* Text color matching the border */
+    padding: 12px 34px; /* Padding around the text */
+    font-size: 16px; /* Increased font size for better readability */
+    cursor: pointer; /* Indicates it's clickable */
+    border-radius: 25px; /* Rounded corners for a modern look */
+    font-weight: bold; /* Make the text bold for emphasis */
+    text-transform: uppercase; /* Capitalize all letters for a more striking appearance */
+    font-family: 'Poppins', sans-serif; /* Modern font for better readability */
+    transition: all 0.3s ease-in-out; /* Smooth transition effect */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
 }
+
+.hero:hover {
+    background: rgba(3, 53, 255, 0.984); /* Add background color on hover */
+    color: #fff; /* Change text color to white when hovered */
+    transform: scale(1.05); /* Slightly enlarge the button for emphasis */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Increase shadow on hover for a floating effect */
+}
+
 
 
 
