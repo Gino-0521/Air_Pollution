@@ -56,3 +56,4 @@ function addPushpin(city, aqi, countryName) {
 
     map.entities.push(pin);
 }
+
