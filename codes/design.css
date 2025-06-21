@@ -156,7 +156,7 @@ nav img{
 .sub-header {
     height: 50vh;
     width: 100%;
-    background-image: linear-gradient(rgba(4,9,30,0.7), rgba(4,9,30,0.7)), url(images/background.jpg);
+    background-image: linear-gradient(rgba(4,9,30,0.7), rgba(4,9,30,0.7)), url(images/tree.jpg);
     background-size:cover;
     background-position-y:85%;
     background-position-x: 10%;
