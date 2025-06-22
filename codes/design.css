@@ -367,10 +367,12 @@ nav img{
 .donate h1{
     margin: 0;
     margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
 }
-.donate p{
-    margin: 0;
-    margin-bottom: 40px;
+.donate h2{
+    font-size:14px;
+    color:#302c2c;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
 }
 
 .donate-col h1 {
