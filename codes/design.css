@@ -1,7 +1,7 @@
 *{
     margin:0;
     padding:0;
-    font-family: Helvetica, sans-serif;
+    font-family: "Poppins", sans-serif;
 }
 .header{
     min-height: 100vh;
@@ -58,14 +58,7 @@ nav img{
     text-align: center;
 }
 .text-box h1{
-    font-size: 100px;
-    font-weight: bold;
-    background: linear-gradient(90deg, rgba(3, 53, 255, 1), rgb(249, 141, 33)); 
-    color: transparent;
-    background-clip: text; 
-    -webkit-background-clip: text; 
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4); 
-    margin-bottom: 20px;
+    font-size: 86px;
 }
 .text-box p{
     font-size: 20px;
@@ -100,8 +93,8 @@ nav img{
 
 .visit:hover {
     background: rgba(3, 53, 255, 0.984);
-    animation: none; 
-    transform: scale(1.1); 
+    animation: none; /* Stops the pulse effect on hover */
+    transform: scale(1.1); /* Slightly enlarge on hover */
 }
 
 .info{
@@ -119,11 +112,11 @@ nav img{
     text-align: center;
     flex-direction: column;
     font-size: 32px;
-    border: 5px solid rgb(205, 0, 0); 
-    border-radius: 15px; 
-    box-shadow: 0px 4px 15px rgb(255, 255, 255); 
-    overflow: hidden; 
-    background-color: #000000; 
+    border: 5px solid rgb(205, 0, 0); /* Add border around the map */
+    border-radius: 15px; /* Rounded corners for the container */
+    box-shadow: 0px 4px 15px rgb(255, 255, 255); /* Subtle shadow around the container */
+    overflow: hidden; /* Ensures the map fits inside the container without overflow */
+    background-color: #000000; /* Light background color */
     margin: 20px; /* Optional margin */
 }
 
@@ -139,10 +132,10 @@ nav img{
 
 #map {
     width: 90%;
-    height: 80%; 
+    height: 80%; /* Reduce height for better design */
     border-radius: 10px; /* Rounded corners for the map */
-    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); 
-    border: 3px solid #ddd; 
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow for map */
+    border: 3px solid #ddd; /* Light border around the map */
 }
 
 
@@ -172,7 +165,7 @@ nav img{
     color: rgb(202, 223, 242);
 }
 .sub-header h1{
-    margin: 0 20px;
+    margin: 0 15px;
     padding-top: 0%;
 }
 
@@ -202,8 +195,8 @@ nav img{
     background-image: url('images/info\ bg\ pg.webp'); /* Adjust the path if needed */
     background-size: cover;
     background-position: center;
-    opacity: 0.5;  
-    z-index: -1; 
+    opacity: 0.5;  /* Adjust opacity here */
+    z-index: -1;  /* Ensures the background is behind the content */
 }
 /* --- Image Grid Section --- */
 
@@ -260,23 +253,14 @@ nav img{
 /*----contact us page----*/
 /*----contact us page----*/
 
-.location {
-    width: 90%; 
-    margin: 30px auto; 
-    padding: 60px 0; 
-    text-align: center; /* Centers the content */
-    background-color: #000000e0; 
-    border-radius: 8px; 
+.location{
+    width: 80%;
+    margin: auto;
+    padding:80px 0;
 }
-
-.location iframe {
-    width: 100%; 
-    height: 450px; 
-    border: none; 
-    border-radius: 8px; 
+.location iframe{
+    width: 100%;
 }
-
-
 .contact-us{
     width: 80%;
     margin: auto;
@@ -297,63 +281,35 @@ nav img{
 }
 .contact-col div .fa-solid{
     font-size: 28px;
-    color: rgb(3, 165, 0);
+    color: rgba(3, 53, 255, 0.984);
     margin: 10px;
 }
 
-
-
-.contact-col div h5 {
-    font-size: 20px; 
-    margin-bottom: 0px; 
-    color: #333333; 
-    font-weight: 600; 
-    letter-spacing: 1px; 
-    padding: 8px 0; 
-    font-family: 'Poppins', sans-serif; 
-    background: linear-gradient(135deg, #00bcd4, #9e05e4); 
-    -webkit-background-clip: text; 
-    color: transparent; 
-    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3); 
-    transition: all 0.3s ease-in-out; 
+.contact-col div p{
+    padding: 0;
 }
 
-.contact-col div h5:hover {
-    color: #1e90ff; 
-    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.4); 
-    transform: scale(1.05); 
-    cursor: pointer; /* Change cursor to pointer to indicate it's clickable */
+.contact-col div h5{
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: rgb(119, 119, 119);
+    font-weight: 400;
 }
-
-.contact-col p {
-    font-size: 20px; 
-    margin-bottom: 20px; 
-    font-weight: bold; 
-    color: #333333; 
-    font-family: 'Poppins', sans-serif; 
+.contact-col input, .contact-col textarea{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 17px;
+    outline: none;
+    border: 1px solid black;
 }
-
-
-.hero {
-    border: 2px solid rgba(3, 53, 255, 0.984); 
-    background: transparent; /* Transparent background */
-    color: rgba(3, 53, 255, 0.984); 
-    padding: 12px 34px; /* Padding around the text */
-    font-size: 16px; 
-    cursor: pointer; /* Indicates it's clickable */
-    border-radius: 25px;
-    font-weight: bold; 
-    text-transform: uppercase; 
-    font-family: 'Poppins', sans-serif; 
-    transition: all 0.3s ease-in-out; 
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
-}
-
-.hero:hover {
-    background: rgba(3, 53, 255, 0.984); 
-    color: #fff; 
-    transform: scale(1.05); 
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+.hero{
+    border: 1px solid rgba(3, 53, 255, 0.984);
+    background: transparent;
+    color:rgba(3, 53, 255, 0.984);
+    padding: 12px 34px;
+    font-size: 13px;
+    cursor: pointer;
+    
 }
 
 
@@ -374,12 +330,10 @@ nav img{
 .donate h1{
     margin: 0;
     margin-bottom: 20px;
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
 }
-.donate h2{
-    font-size:14px;
-    color:#302c2c;
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+.donate p{
+    margin: 0;
+    margin-bottom: 40px;
 }
 
 .donate-col h1 {
@@ -414,7 +368,6 @@ th, td {
     border-bottom: 4px solid #8ea5db;
     border-right: 4px solid #8ea5db;
     border-left: 4px solid #8ea5db;
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4); 
 }
 
 th {
@@ -438,10 +391,10 @@ a {
 .tracker-page {
     position: relative;
     text-align: center;
-    padding: 20px; 
-    color: white; 
-    height: 100%; 
-    overflow: hidden; 
+    padding: 20px; /* Add padding for content spacing */
+    color: white; /* Ensures content text is white for visibility */
+    height: 100%; /* Ensure the background covers the entire page */
+    overflow: hidden; /* Prevents overflow */
 }
 
 .tracker-page::before {
@@ -451,12 +404,12 @@ a {
     left: 0;
     right: 0;
     bottom: 0;
-    background-image: url("images/tracker.webp"); 
-    background-size: cover; 
-    background-position: center; 
-    background-attachment: fixed; 
-    opacity: 0.5; 
-    z-index: -1; 
+    background-image: url("images/tracker.webp"); /* Image path */
+    background-size: cover; /* Ensures the background image covers the entire section */
+    background-position: center; /* Centers the background image */
+    background-attachment: fixed; /* Keeps the background fixed while scrolling */
+    opacity: 0.5; /* Adjust opacity here */
+    z-index: -1; /* Places the background behind the content */
 }
 
 .search-container {
@@ -469,8 +422,8 @@ a {
 }
 
 .search-container label {
-    font-size: 20px; 
-    font-weight: bold; 
+    font-size: 20px; /* Adjust the font size as needed */
+    font-weight: bold; /* Optional: makes the label bold */
 }
 
 .search-container input {
