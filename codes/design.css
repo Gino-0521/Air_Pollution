@@ -407,6 +407,7 @@ th, td {
     border-bottom: 4px solid #8ea5db;
     border-right: 4px solid #8ea5db;
     border-left: 4px solid #8ea5db;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4); 
 }
 
 th {
