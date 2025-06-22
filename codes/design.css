@@ -59,6 +59,13 @@ nav img{
 }
 .text-box h1{
     font-size: 100px;
+    font-weight: bold;
+    background: linear-gradient(90deg, rgba(3, 53, 255, 1), rgb(249, 141, 33)); 
+    color: transparent;
+    background-clip: text; 
+    -webkit-background-clip: text; 
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4); 
+    margin-bottom: 20px;
 }
 .text-box p{
     font-size: 20px;
@@ -367,10 +374,12 @@ nav img{
 .donate h1{
     margin: 0;
     margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
 }
-.donate p{
-    margin: 0;
-    margin-bottom: 40px;
+.donate h2{
+    font-size:14px;
+    color:#302c2c;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
 }
 
 .donate-col h1 {
@@ -405,6 +414,7 @@ th, td {
     border-bottom: 4px solid #8ea5db;
     border-right: 4px solid #8ea5db;
     border-left: 4px solid #8ea5db;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4); 
 }
 
 th {
