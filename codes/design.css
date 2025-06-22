@@ -531,8 +531,13 @@ a {
     position: relative;
 }
 
+
 .aqi-widget:hover .aqi-box {
     transform: rotateY(180deg);
+}
+
+.aqi-box .aqi-value, .aqi-box .aqi-status {
+    backface-visibility: hidden;
 }
 
 .aqi-box::after {
@@ -549,7 +554,6 @@ a {
     font-size: 1.2em;
     font-weight: bold;
 }
-
 .aqi-value {
     font-size: 2.8em;
     font-weight: bold;
