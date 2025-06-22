@@ -59,6 +59,13 @@ nav img{
 }
 .text-box h1{
     font-size: 100px;
+    font-weight: bold;
+    background: linear-gradient(90deg, rgba(3, 53, 255, 1), rgb(249, 141, 33)); 
+    color: transparent;
+    background-clip: text; 
+    -webkit-background-clip: text; 
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4); 
+    margin-bottom: 20px;
 }
 .text-box p{
     font-size: 20px;
