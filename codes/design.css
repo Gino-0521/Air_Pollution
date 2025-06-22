@@ -1,7 +1,7 @@
 *{
     margin:0;
     padding:0;
-    font-family: "Poppins", sans-serif;
+    font-family: Helvetica, sans-serif;
 }
 .header{
     min-height: 100vh;
@@ -58,7 +58,7 @@ nav img{
     text-align: center;
 }
 .text-box h1{
-    font-size: 86px;
+    font-size: 100px;
 }
 .text-box p{
     font-size: 20px;
@@ -165,7 +165,7 @@ nav img{
     color: rgb(202, 223, 242);
 }
 .sub-header h1{
-    margin: 0 15px;
+    margin: 0 20px;
     padding-top: 0%;
 }
 
@@ -301,7 +301,6 @@ nav img{
     margin-bottom: 0px; 
     color: #333333; 
     font-weight: 600; 
-    text-transform: capitalize; 
     letter-spacing: 1px; 
     padding: 8px 0; 
     font-family: 'Poppins', sans-serif; 
