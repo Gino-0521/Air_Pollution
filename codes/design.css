@@ -307,7 +307,7 @@ nav img{
     padding: 8px 0; 
     font-family: 'Poppins', sans-serif; 
     background: linear-gradient(135deg, #00bcd4, #9e05e4); 
-    -webkit-background-clip: text; 
+    background-clip: text; 
     color: transparent; 
     text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3); 
     transition: all 0.3s ease-in-out; 
@@ -484,6 +484,7 @@ a {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
+    text-transform: capitalize;
     justify-content: center;
     padding: 10px;
 }
@@ -523,8 +524,13 @@ a {
     position: relative;
 }
 
+
 .aqi-widget:hover .aqi-box {
     transform: rotateY(180deg);
+}
+
+.aqi-box .aqi-value, .aqi-box .aqi-status {
+    backface-visibility: hidden;
 }
 
 .aqi-box::after {
@@ -541,7 +547,6 @@ a {
     font-size: 1.2em;
     font-weight: bold;
 }
-
 .aqi-value {
     font-size: 2.8em;
     font-weight: bold;
